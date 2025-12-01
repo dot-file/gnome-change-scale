@@ -2,6 +2,7 @@
 A simple bash script to change screen scaling on GNOME 47+. Uses gdctl under the hood.
 
 Please note that using this script with multiple monitors has not been tested.
+Also, for some weird reason the scaling gets reset after reboot, even though the new value is set system-wide and is displayed, for example, in GNOME settings.
 
 ## Usage
 
